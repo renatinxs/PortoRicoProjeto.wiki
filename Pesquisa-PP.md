@@ -1,3 +1,10 @@
+Renato OLiveira
+Samuel Barbosa
+Guilherme Silva
+João Durigam
+
+
+
 = 🇵🇷 Porto Rico =
 
 == Introdução ==
