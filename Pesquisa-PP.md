@@ -1,6 +1,6 @@
-Renato OLiveira
-Samuel Barbosa
-Guilherme Silva
+Renato OLiveira,
+Samuel Barbosa,
+Guilherme Silva e 
 João Durigam
 
 
